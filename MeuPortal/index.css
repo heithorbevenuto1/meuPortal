@@ -1,0 +1,151 @@
+/* reset basico */
+*{ 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: solid #ff79b7 0px; 
+ 
+
+    /* 2. base da pagina */
+
+body{
+    font-family: 'Arial Marrow', Arial, sans-serif;
+    color:#333;
+    min-height: 100vh;
+    display:flex;
+    justify-content:center;
+    background-color: #ffffff;
+
+}
+
+/* 3. fundo */
+.fundo{
+    position: fixed;
+    top: 0;
+    width: 50%;
+    height: 100%;
+    z-index: -1;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+
+.fundo-esquerda{
+    left: 0;
+    background-image: url("./imgs/criancas.png");
+}
+
+.fundo-direita{
+    right: 0;
+    background-image: url("./imgs/menina.png");
+}
+
+.login{
+    width: 500px;
+    max-width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: start;
+    align-items: center;
+    text-align: center;
+    background-color: #ffffffd9;
+    background-color: rgb(255 255 255 / 0.9);
+    
+
+}
+
+/* 4. TEXTOS E IMAGENS */
+.login h1{
+    font-size: 17.5px;
+    font-weight: normal;
+    text-transform: uppercase;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #fff;
+}
+
+.logo{
+    display: block;
+    width: 320px;
+    max-width: 100%;
+    margin: 4px auto 36px;
+}
+
+.login h2{
+    font-size: 14px;
+    font-weight: normal;
+    text-transform: uppercase;
+
+    /* configurações para deixar da mesma largura da logo */
+    width: 320px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 40px;
+}
+
+
+/*5. formulario*/
+
+input[type="text"],
+input[type="password"]{
+    display: block;
+
+    /*alteração de largura*/
+    width: 320px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 14px 12px;
+    margin-bottom: 40px;
+    font-size: 16px;
+    color: #333;
+    background-color: rgb(255 255 255);
+    border:solid #c8c8c8 1px;
+    
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus{
+    outline: none;
+    border-color: #4aa3e8;
+}
+
+button{
+    padding: 12PX 22PX;
+    margin-bottom: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    font-style: italic;
+    text-transform: uppercase;
+    color: #fff;
+    background-color: #d73220;
+    border: none;
+    cursor: pointer;
+
+
+}
+
+
+button:hover{
+    background-color: #626262;
+}
+form{
+    margin-bottom: 20px;
+}
+
+
+/* 6- links*/
+.links{
+    font-size: 15px;
+}
+
+a{
+    color: #d73220;
+}
