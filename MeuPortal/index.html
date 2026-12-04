@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="index.css">
+    <link rel="shortcut icon" href="icon-senai.ico">
 </head>
 
 <body>
@@ -13,10 +14,35 @@
     <div class="fundo fundo-esquerda"></div>
     <div class="fundo fundo-direita"></div>
 
+    <!--elementos so popup-->
+    <!-- CONTROLADOR-->
+    <input type="checkbox" id="popup-fechado" class="popup-controle">
+
+    <!-- popup-->
+    <div class="popup"><!--caixa preta-->
+        <div class="popup-caixa"> <!--caixa branca-->
+            <Label for="popup-fechado" class="popup-fechar" title="fechar">&times;</Label>
+            <h2> Conheça o Portal</h2>
+            <p>Assista o video antes de fazer o login</p>
+            <!--<video style="
+            background-position: center;" width="480" height="270" controls autoplay muted>
+
+                <source src="./videos/video-senaiplay.mp4" type="video/mp4">
+
+            </video>-->
+            <iframe src="https://www.youtube.com/embed/pbnaDhTSepA?autoplay=1&mute=1&rel=0"
+                title="Video de apresentação" allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+
+
+
     <!--painel central de login(inputs/campos)-->
     <main class="login">
         <h1>Bem-vindo ao</h1>
-        <img class="logo" src="./imgs/logo-portal-senai.png" alt="logo do portal educacional senai">
+        <img class="logo" src="./imgs/logo-portal-senai-1.png" alt="logo do portal educacional senai">
         <h2>Faça seu login e conheça as novidades</h2>
 
         <form>
@@ -25,9 +51,10 @@
             <button type="submit">Entrar</button>
         </form>
 
-        <p class="links"> Não tenho acesso. <a href="#"> O que fazer</a></p>
+
+
+        <p class="links"> Não tenho acesso. <a href="#"> O que fazer</a></p> <br>
         <a href="#"> Esqueci minha senha</a>
-    </main>
 
 </body>
 
